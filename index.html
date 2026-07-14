@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Workshop Meta ADS Cuenca — Meta Ads en 2 días</title>
+    <meta name="description"
+        content="Workshop presencial e intensivo de Meta Ads en Cuenca, Ecuador. 2 días, cupos limitados a 22 personas." />
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎟️</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ===== MOBILE HEADER ===== -->
+    <div class="mobile-header">
+        <a href="#" class="nav-logo">
+            <span class="logo-icon">🎟️</span>
+            <span class="logo-text">Workshop <strong>Meta ADS Cuenca</strong></span>
+        </a>
+    </div>
+
+    <!-- ===== BARRA FLOTANTE DE CUPOS ===== -->
+    <div class="cupos-float" id="cupos-float">
+        <span class="cupos-float-dot"></span>
+        <span>Quedan <strong id="cupos-float-num">17</strong> de 22 cupos</span>
+    </div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🎟️</span>
+                <span class="logo-text">Workshop <strong>Meta ADS Cuenca</strong></span>
+            </a>
+            <div class="nav-countdown" id="nav-countdown">
+                <span class="timer-label">El evento empieza en:</span>
+                <strong><span id="cd-days">00</span>d <span id="cd-hours">00</span>h <span
+                        id="cd-mins">00</span>m</strong>
+            </div>
+            <a href="#precio" class="btn btn-primary abrir-checkout">Reservar mi cupo</a>
+        </div>
+    </nav>
+
+    <!-- ===== 1. HERO ===== -->
+    <header class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-inner">
+            <h1 class="hero-title">Aprende Meta Ads en 2 días y comienza a conseguir más clientes para tu negocio.</h1>
+            <p class="hero-sub">Workshop presencial e intensivo para dueños de negocios que quieren dejar de perder
+                dinero en publicidad y aprender a crear campañas que realmente generen ventas.</p>
+
+            <!-- Ticket stub -->
+            <div class="ticket-stub">
+                <div class="ticket-main">
+                    <div class="ticket-item">
+                        <span class="ticket-icon">📅</span>
+                        <div><strong>Viernes 21 y sábado 22</strong><span>de agosto, 2026</span></div>
+                    </div>
+                    <div class="ticket-item">
+                        <span class="ticket-icon">📍</span>
+                        <div><strong>Cuenca, Ecuador</strong><span>Ubicación exacta al confirmar</span></div>
+                    </div>
+                    <div class="ticket-item">
+                        <span class="ticket-icon">👥</span>
+                        <div><strong>Solo 22 cupos</strong><span>Atención personalizada</span></div>
+                    </div>
+                    <div class="ticket-item">
+                        <span class="ticket-icon">🥐</span>
+                        <div><strong>Brunch y coffee break</strong><span>Ambos días</span></div>
+                    </div>
+                </div>
+                <div class="ticket-perforation"></div>
+                <div class="ticket-stub-end">
+                    <a href="#precio" class="btn btn-primary btn-block abrir-checkout">Reservar mi cupo</a>
+                </div>
+            </div>
+
+            <div class="hero-social-proof">
+            </div>
+    </header>
+
+    <!-- ===== 2. BARRA DE CONFIANZA ===== -->
+    <section class="trust-bar">
+        <div class="container trust-grid">
+            <div class="trust-pill"><span>✅</span> 2 días intensivos</div>
+            <div class="trust-pill"><span>✅</span> 100% práctico</div>
+            <div class="trust-pill"><span>✅</span> Brunch y coffee break</div>
+            <div class="trust-pill"><span>✅</span> Cupos limitados</div>
+            <div class="trust-pill"><span>✅</span> Certificado</div>
+        </div>
+    </section>
+
+    <!-- ===== 3. EL PROBLEMA ===== -->
+    <section class="section problem" id="problema">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">El problema</span>
+                <h2 class="section-title">¿Por qué la mayoría de negocios pierde dinero en Meta Ads?</h2>
+            </div>
+            <div class="problem-grid">
+                <div class="problem-card"><span class="problem-x">✗</span>
+                    <p>Publican y promocionan sin estrategia.</p>
+                </div>
+                <div class="problem-card"><span class="problem-x">✗</span>
+                    <p>No saben segmentar a su cliente ideal.</p>
+                </div>
+                <div class="problem-card"><span class="problem-x">✗</span>
+                    <p>Gastan dinero sin medir resultados.</p>
+                </div>
+                <div class="problem-card"><span class="problem-x">✗</span>
+                    <p>No saben si un anuncio realmente funciona.</p>
+                </div>
+                <div class="problem-card"><span class="problem-x">✗</span>
+                    <p>Dependen de agencias sin entender el proceso.</p>
+                </div>
+            </div>
+            <p class="problem-bridge">En este evento aprenderás exactamente cómo evitar esos errores.</p>
+        </div>
+    </section>
+
+    <!-- ===== 4. QUÉ LOGRARÁS ===== -->
+    <section class="section results" id="logros">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Resultados</span>
+                <h2 class="section-title">Al terminar estos dos días podrás...</h2>
+            </div>
+            <div class="results-grid">
+                <div class="result-item"><span class="check">✔</span> Crear campañas de Meta Ads desde cero.</div>
+                <div class="result-item"><span class="check">✔</span> Encontrar a tu cliente ideal.</div>
+                <div class="result-item"><span class="check">✔</span> Crear anuncios que venden.</div>
+                <div class="result-item"><span class="check">✔</span> Configurar correctamente tu cuenta de Meta Ads.
+                </div>
+                <div class="result-item"><span class="check">✔</span> Medir resultados reales de tus campañas.</div>
+                <div class="result-item"><span class="check">✔</span> Optimizar campañas activas.</div>
+                <div class="result-item"><span class="check">✔</span> Saber cuándo y cómo aumentar tu presupuesto.</div>
+                <div class="result-item"><span class="check">✔</span> Aplicarlo de inmediato en tu propio negocio.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 5. AGENDA ===== -->
+    <section class="section agenda" id="agenda">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Agenda del evento</span>
+                <h2 class="section-title">Dos días, un plan claro</h2>
+            </div>
+            <div class="agenda-grid">
+                <div class="agenda-day">
+                    <div class="agenda-day-header"><span>Día 1 · De cero a tu primera campaña lista</span>
+                        <h3>Viernes</h3>
+                    </div>
+                    <ul class="agenda-list">
+                        <li><span class="agenda-time">09:00</span>
+                            <div><strong>Módulo 1 — Fundamentos del Ecosistema Meta Ads.</strong> Business Manager,
+                                Administrador de Anuncios y estructura de campañas.</div>
+                        </li>
+                        <li><span class="agenda-time">10:30</span>
+                            <div><strong>Módulo 2 — Construye campañas con estrategia.</strong> Objetivos, embudos de
+                                venta, públicos, segmentación, presupuesto y calendario.</div>
+                        </li>
+                        <li><span class="agenda-time">12:30</span> 🥐 Brunch y networking</li>
+                        <li><span class="agenda-time">13:30</span>
+                            <div><strong>Módulo 3 — Crea anuncios que realmente venden.</strong> Copy, CTAs, creativos
+                                con IA, formatos, pruebas A/B y campañas hacia WhatsApp.</div>
+                        </li>
+                        <li><span class="agenda-time">15:30</span>
+                            <div><strong>Módulo 4 — Lanza campañas profesionales.</strong> Configuración en vivo,
+                                públicos, ubicaciones, eventos de conversión e instalación del Píxel.</div>
+                        </li>
+                        <li><span class="agenda-time">17:00</span> Práctica guiada: dejas tu primera campaña lista para
+                            publicar</li>
+                    </ul>
+                </div>
+                <div class="agenda-day">
+                    <div class="agenda-day-header"><span>Día 2 · De los datos al escalamiento</span>
+                        <h3>Sábado</h3>
+                    </div>
+                    <ul class="agenda-list">
+                        <li><span class="agenda-time">09:00</span>
+                            <div><strong>Módulo 5 — Optimización y Métricas.</strong> CPM, CTR, CPC, CPA, ROAS,
+                                frecuencia y diagnóstico de campañas.</div>
+                        </li>
+                        <li><span class="agenda-time">10:45</span>
+                            <div><strong>Módulo 6 — Escalamiento de campañas.</strong> Escalamiento horizontal y
+                                vertical, Meta Advantage+ y redistribución de presupuesto.</div>
+                        </li>
+                        <li><span class="agenda-time">12:30</span> 🥐 Brunch y coffee break</li>
+                        <li><span class="agenda-time">13:30</span>
+                            <div><strong>Módulo 7 — Casos reales y revisión de campañas.</strong> Revisión y corrección
+                                personalizada de tu propio negocio.</div>
+                        </li>
+                        <li><span class="agenda-time">15:30</span>
+                            <div><strong>Módulo 8 — Introducción práctica a Google y TikTok Ads.</strong> Cómo aplicar
+                                la misma estrategia en ambas plataformas.</div>
+                        </li>
+                        <li><span class="agenda-time">17:00</span> Preguntas, cierre y entrega de certificados</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="agenda-note">El programa completo abarca 8 módulos. En el workshop presencial se condensan en
+                formato intensivo y 100% práctico, con revisión personalizada de tu negocio incluida en el Módulo 7.</p>
+        </div>
+    </section>
+
+    <!-- ===== 6. TODO LO QUE INCLUYE ===== -->
+    <section class="section incluye" id="incluye">
+        <div class="container">
+            <div class="incluye-card">
+                <div class="section-header">
+                    <span class="section-tag">Tu inscripción incluye</span>
+                    <h2 class="section-title">Todo lo que incluye tu inscripción</h2>
+                </div>
+                <div class="incluye-grid">
+                    <div class="incluye-item"><span>✅</span> 2 días de capacitación presencial con los 8 módulos del
+                        programa</div>
+                    <div class="incluye-item"><span>✅</span> Material digital de cada módulo (fundamentos, estrategia,
+                        anuncios, lanzamiento, métricas, escalamiento, casos reales y multi-plataforma)</div>
+                    <div class="incluye-item"><span>✅</span> Brunch y coffee break ambos días</div>
+                    <div class="incluye-item"><span>✅</span> Certificado de participación</div>
+                    <div class="incluye-item"><span>✅</span> Plantilla de estructura de campañas y públicos</div>
+                    <div class="incluye-item"><span>✅</span> Checklist de lanzamiento y de métricas (CPM, CTR, CPC, CPA,
+                        ROAS)</div>
+                    <div class="incluye-item"><span>✅</span> Revisión personalizada de tu campaña (Módulo 7)</div>
+                    <div class="incluye-item"><span>✅</span> Grupo privado de la comunidad</div>
+                    <div class="incluye-item"><span>✅</span> Acceso a futuras actualizaciones del contenido</div>
+                </div>
+                <div class="incluye-cta-wrap">
+                    <button type="button" class="btn btn-primary btn-lg abrir-checkout" id="cta-incluye">
+                        Reservar mi cupo
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 7. PARA QUIÉN ES ===== -->
+    <section class="section para-quien" id="para-quien">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Exclusivo</span>
+                <h2 class="section-title">Este workshop es únicamente para dueños de negocios...</h2>
+            </div>
+            <div class="para-quien-grid">
+                <div class="pq-item"><span>✔</span> Dueños de negocios físicos o locales</div>
+                <div class="pq-item"><span>✔</span> Dueños de e-commerce o tiendas online</div>
+                <div class="pq-item"><span>✔</span> Proveedores de servicios y profesionales</div>
+                <div class="pq-item"><span>✔</span> Emprendedores que quieren escalar sus ventas</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 8. GALERÍA ===== -->
+    <section class="section galeria" id="galeria">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Galería</span>
+                <h2 class="section-title">Así se vive un evento del Workshop Meta ADS Cuenca</h2>
+            </div>
+            <!-- GALERÍA: reemplaza estos placeholders con fotos reales del lugar, brunch, y eventos anteriores -->
+            <div class="galeria-grid">
+                <div class="galeria-item galeria-1"><span>📸 Foto del lugar</span></div>
+                <div class="galeria-item galeria-2"><span>📸 Participantes trabajando</span></div>
+                <div class="galeria-item galeria-3"><span>📸 Brunch / coffee break</span></div>
+                <div class="galeria-item galeria-4"><span>📸 Evento anterior</span></div>
+                <div class="galeria-item galeria-5"><span>📸 Instructor enseñando</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 9. SOBRE EL INSTRUCTOR ===== -->
+    <section class="section instructor" id="instructor">
+        <div class="container instructor-grid">
+            <!-- INSTRUCTOR: reemplaza foto, nombre y bio real -->
+            <div class="instructor-photo">👤</div>
+            <div class="instructor-copy">
+                <span class="section-tag">Sobre el instructor</span>
+                <h2 class="section-title">[Nombre del instructor]</h2>
+                <p>Breve historia profesional del instructor: cómo empezó, su experiencia gestionando campañas de Meta
+                    Ads, y por qué está calificado para enseñar este workshop.</p>
+                <div class="instructor-stats">
+                    <div class="instructor-stat"><strong>+X años</strong><span>De experiencia</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 10. CUPOS ===== -->
+    <section class="section cupos-section" id="cupos">
+        <div class="container">
+            <div class="cupos-card">
+                <h2 class="section-title" style="color:#fff;">Solo existen 22 cupos.</h2>
+                <p>No queremos un evento masivo. Cada participante recibirá atención personalizada durante las
+                    prácticas.</p>
+                <div class="cupos-bar-wrap">
+                    <div class="cupos-bar-bg">
+                        <div class="cupos-bar-fill" style="width:77%;"></div>
+                    </div>
+                    <span class="cupos-bar-label"><strong id="cupos-num">17</strong>/22 cupos disponibles</span>
+                </div>
+                <a href="#precio" class="btn btn-white btn-lg abrir-checkout">Reservar mi cupo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 11. PRECIO ===== -->
+    <section class="section precios" id="precio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Tu inversión</span>
+                <h2 class="section-title">Invierte en tu negocio, en solo 2 días</h2>
+            </div>
+            <div class="pricing-wrap">
+                <div class="pricing-card">
+                    <span class="popular-label">🎟️ Cupo individual</span>
+                    <div class="plan-price">
+                        <span class="price-currency">$</span>
+                        <!-- PRECIO: reemplaza con el precio real del workshop -->
+                        <span class="price-amount">297</span>
+                        <span class="price-period">/pago único</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li>✔ Capacitación 2 días</li>
+                        <li>✔ Brunch y coffee break</li>
+                        <li>✔ Material y plantillas</li>
+                        <li>✔ Certificado</li>
+                        <li>✔ Networking con otros negocios</li>
+                    </ul>
+                    <button type="button" class="btn btn-primary btn-block abrir-checkout" id="cta-precio">Reservar mi
+                        cupo</button>
+                </div>
+            </div>
+            <p class="pricing-guarantee">🛡️ Cupos sujetos a disponibilidad. Confirmación inmediata al completar tu
+                inscripción.</p>
+        </div>
+    </section>
+
+    <!-- ===== 12. FAQ ===== -->
+    <section class="section faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Preguntas frecuentes</span>
+                <h2 class="section-title">Resolvamos tus dudas</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">¿Necesito experiencia previa?<span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>No, el workshop está diseñado para empezar desde cero y avanzar de forma práctica durante los
+                            dos días.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">¿Debo llevar laptop?<span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Sí, te recomendamos traer tu laptop y cargador para realizar las prácticas en vivo.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">¿Incluye comida?<span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Sí, tu inscripción incluye brunch y coffee break ambos días.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">¿Habrá certificado?<span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Sí, recibirás un certificado de participación al finalizar el workshop.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">¿Dónde será el evento?<span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Será en Cuenca, Ecuador. La dirección exacta se comparte al confirmar tu inscripción.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">¿Puedo pagar con tarjeta?<span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Sí, aceptamos tarjeta de débito, crédito y PayPal.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">¿Qué pasa si no puedo asistir?<span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Contáctanos con anticipación para revisar opciones de reprogramación según disponibilidad.
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">¿Hay estacionamiento?<span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Sí, el lugar cuenta con opciones de estacionamiento cercano. Te compartimos los detalles al
+                            confirmar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 13. CTA FINAL ===== -->
+    <section class="cta-final">
+        <div class="container">
+            <h2>No sigas gastando dinero en anuncios que no generan resultados.</h2>
+            <p>Aprende durante dos días exactamente cómo crear campañas que venden.</p>
+            <button type="button" class="btn btn-primary btn-lg abrir-checkout" id="cta-final-btn">Reservar mi
+                cupo</button>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span class="nav-logo"><span class="logo-icon">🎟️</span><span
+                    class="logo-text">Workshop <strong>Meta ADS Cuenca</strong></span></span>
+            <p>© 2026 Workshop Meta ADS Cuenca. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- ===== CHECKOUT MODAL ===== -->
+    <div id="checkout-modal" class="checkout-overlay">
+        <div class="checkout-modal">
+            <button id="close-checkout" class="checkout-close">&times;</button>
+            <div class="checkout-left">
+                <h2 class="checkout-title">Datos personales</h2>
+                <div class="checkout-field">
+                    <label for="email">Tu email</label>
+                    <small>Informa tu email para recibir la confirmación</small>
+                    <input type="email" id="email" placeholder="tucorreo@ejemplo.com">
+                </div>
+                <div class="checkout-field">
+                    <label for="email2">Confirma tu email</label>
+                    <small>Introduce nuevamente tu email</small>
+                    <input type="email" id="email2" placeholder="tucorreo@ejemplo.com">
+                </div>
+                <div class="checkout-field">
+                    <label for="fullname">Tu nombre completo</label>
+                    <small>Introduce tu nombre completo</small>
+                    <input type="text" id="fullname" placeholder="Juan Pérez García">
+                </div>
+                <div class="checkout-field">
+                    <label for="phone">Teléfono</label>
+                    <div class="phone-group">
+                        <div class="phone-prefix">🇪🇨 +593</div>
+                        <input type="tel" id="phone" placeholder="99 999 9999">
+                    </div>
+                </div>
+                <div class="checkout-field">
+                    <label>Cupón de descuento</label>
+                    <small>¿Tienes un cupón de descuento?</small>
+                    <div class="coupon-group">
+                        <input type="text" id="coupon" placeholder="Ingresa tu cupón">
+                        <button type="button" class="coupon-btn">Aplicar</button>
+                    </div>
+                </div>
+                <div class="checkout-field">
+                    <label>Selecciona el método de pago</label>
+                    <div class="payment-methods">
+                        <button type="button" id="pay-card" class="payment-option active">
+                            💳
+                            <span>Débito / Crédito</span>
+                        </button>
+                        <button type="button" id="pay-paypal" class="payment-option">
+                            <i class="fa-brands fa-paypal paypal-icon"></i>
+                            <span>PayPal</span>
+                        </button>
+                    </div>
+                    <p class="payment-selected" id="payment-msg">El método de pago seleccionado es <strong>Débito /
+                            Crédito</strong></p>
+                </div>
+                <div id="card-fields">
+                    <div class="checkout-field">
+                        <label for="cardnumber">Número de tarjeta</label>
+                        <input type="text" id="cardnumber" placeholder="1234 5678 9012 3456">
+                    </div>
+                    <div class="card-row">
+                        <div class="checkout-field">
+                            <label for="expiry">Vencimiento</label>
+                            <input type="text" id="expiry" placeholder="MM/AA">
+                        </div>
+                        <div class="checkout-field">
+                            <label for="cvv">CVV</label>
+                            <input type="text" id="cvv" placeholder="123">
+                        </div>
+                    </div>
+                </div>
+                <div id="paypal-fields" style="display:none;">
+                    <div class="paypal-box">
+                        <i class="fa-brands fa-paypal paypal-big-icon"></i>
+                        <p>Serás redirigido a <strong>PayPal</strong> para completar tu pago de forma segura.</p>
+                    </div>
+                </div>
+                <button type="button" id="checkout-pay-btn" class="checkout-pay-btn">Completar reserva 🔒</button>
+                <p class="secure-text">Pago 100% seguro y encriptado</p>
+            </div>
+            <div class="checkout-right">
+                <h3>Workshop Meta ADS Cuenca — Presencial</h3>
+                <!-- PRECIO EN MODAL: mantener igual al precio de la sección 11 -->
+                <h1>$297</h1>
+                <p>Pago único · Cupo individual</p>
+                <ul>
+                    <li>✔ 2 días de capacitación presencial</li>
+                    <li>✔ Brunch y coffee break</li>
+                    <li>✔ Material y plantillas descargables</li>
+                    <li>✔ Certificado de participación</li>
+                    <li>✔ Networking con otros negocios</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
